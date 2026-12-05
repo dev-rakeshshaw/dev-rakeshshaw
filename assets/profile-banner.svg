@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rakesh Shaw — Full Stack Generative AI Engineer</title>
+  <desc id="desc">An editorial banner in warm cream, muted sage, charcoal and terracotta, with a subtle abstract retrieval and reasoning motif.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7B806F" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F1E8"/>
+      <stop offset="1" stop-color="#EAE7DB"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="0" y="0" width="1200" height="360" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="360" fill="url(#paper)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <path d="M0 292C180 248 270 342 455 300S760 240 930 282s190 42 270 4v74H0Z" fill="#DCE1D2" opacity=".62"/>
+    <circle cx="1040" cy="112" r="152" fill="#AAB69C" opacity=".20"/>
+    <circle cx="1040" cy="112" r="112" fill="none" stroke="#66745F" stroke-opacity=".48" stroke-width="1.5"/>
+    <circle cx="1040" cy="112" r="76" fill="none" stroke="#66745F" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="4 7"/>
+    <path d="M936 112h208M1040 8v208" stroke="#66745F" stroke-opacity=".28"/>
+    <g transform="translate(870 72)" fill="none" stroke="#596653" stroke-width="2">
+      <rect x="0" y="0" width="54" height="42" rx="7" fill="#F5F1E8"/>
+      <rect x="25" y="36" width="54" height="42" rx="7" fill="#E5E8DC"/>
+      <rect x="50" y="72" width="54" height="42" rx="7" fill="#D8DED0"/>
+      <path d="M54 21h27M79 57h27M104 93h18" stroke-linecap="round"/>
+      <circle cx="122" cy="93" r="5" fill="#B66D52" stroke="none"/>
+    </g>
+    <path d="M810 266l42-24 42 24-42 24Z" fill="#B66D52" opacity=".9"/>
+    <path d="M852 242v48" stroke="#F5F1E8" stroke-opacity=".75"/>
+    <text x="76" y="76" fill="#68745F" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5">ENGINEERING / GENERATIVE AI</text>
+    <text x="72" y="166" fill="#30352F" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" letter-spacing="-1.8">RAKESH SHAW</text>
+    <path d="M77 190h68" stroke="#B66D52" stroke-width="4" stroke-linecap="round"/>
+    <text x="77" y="232" fill="#454C43" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" letter-spacing="1.1">FULL STACK GENERATIVE AI ENGINEER</text>
+    <text x="77" y="270" fill="#687064" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".4">Building intelligent systems. Engineering reliable software.</text>
+    <text x="77" y="326" fill="#73796D" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2.4">RAG  /  LLM APPLICATIONS  /  AI AGENTS  /  PYTHON</text>
+    <text x="1120" y="330" text-anchor="end" fill="#73796D" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">RS — 01</text>
+  </g>
+</svg>
