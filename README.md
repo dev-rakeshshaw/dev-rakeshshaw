@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
   <img src="./assets/profile-banner.gif" width="100%" alt="Rakesh Shaw — Full Stack Generative AI Engineer" />
 
@@ -145,5 +144,3 @@ Interested in Generative AI, RAG architectures, LLM applications, or engineering
   <br /><br />
   <em>Thoughtful systems. Meaningful engineering. Continuous learning.</em>
 </div>
-
-```
