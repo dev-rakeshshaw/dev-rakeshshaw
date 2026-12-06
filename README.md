@@ -1,14 +1,3 @@
-### Issues Found
-
-1. **Stray code fences (`````) wrapping HTML badge blocks (5 places):** In the header and all four subsections of `02 / Technical toolkit`, backticks wrap the badge `<img>` tags and the closing `</p>` tags. This breaks the HTML structure and causes GitHub to render raw HTML code instead of badges (a common artifact from Pandoc/Markdown conversions).
-2. **Unsupported Pandoc table syntax (`03 / Engineering interests`):** The dashed multiline table format is not supported by GitHub Flavored Markdown (GFM) and will render as broken text and horizontal rules. It needs to be converted to a standard pipe (`|`) table.
-3. **Missing blank lines after `</p>` tags (`02 / Technical toolkit`):** In GFM/CommonMark, an HTML `<p>` block only ends at a blank line. Without a blank line after `</p>`, the following `**Bold heading**` lines remain inside the HTML block and render with literal asterisks instead of bold text.
-4. **Hard line wraps and inconsistent list spacing:** Paragraphs, bullet items (`-   `), and the closing `<em>` tag contain mid-sentence line breaks and extra spaces after dashes. Cleaning these up makes the source easier to maintain.
-
----
-
-### Fixed Markdown
-
 ```markdown
 <div align="center">
   <img src="./assets/profile-banner.gif" width="100%" alt="Rakesh Shaw — Full Stack Generative AI Engineer" />
